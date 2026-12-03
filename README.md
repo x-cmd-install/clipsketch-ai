@@ -37,22 +37,22 @@ Total: **8,028** lines of code across **32** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,888 · **Forks**: 242 · **Open issues**: 13 · **Contributors**: 3
+- **Stars**: 1,889 · **Forks**: 241 · **Open issues**: 11 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 4 · **Open PRs**: 2 · **Closed issues**: 4 · **Open issues**: 9 · **Commits**: 25
+- **Releases**: 1 · **Merged PRs**: 3 · **Open PRs**: 1 · **Closed issues**: 4 · **Open issues**: 7 · **Commits**: 25
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 360d | 2025-12-07 | 1 | 3 | 2 | 2 | 9 | 5 |
-| last720d | 2024-12-12 | 1 | 4 | 2 | 4 | 9 | 25 |
+| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-06 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 360d | 2025-12-08 | 1 | 2 | 1 | 2 | 7 | 3 |
+| last720d | 2024-12-13 | 1 | 3 | 1 | 4 | 7 | 25 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for clipsketch-ai lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T20:23:46Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T23:59:27Z._
