@@ -47,12 +47,12 @@ Total: **8,028** lines of code across **32** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-10 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 360d | 2025-12-12 | 1 | 2 | 1 | 2 | 7 | 3 |
-| last720d | 2024-12-17 | 1 | 3 | 1 | 4 | 7 | 25 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 360d | 2025-12-13 | 1 | 2 | 1 | 2 | 7 | 3 |
+| last720d | 2024-12-18 | 1 | 3 | 1 | 4 | 7 | 25 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for clipsketch-ai lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T06:34:15Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:00:50Z._
